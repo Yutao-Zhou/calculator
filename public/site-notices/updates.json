@@ -14,6 +14,24 @@
         "title": "新增站点通知和功能更新记录",
         "summary": "打开「通知与更新」即可查看站点公告和功能变更。重要通知会显示在页面顶部。"
       }
+    },
+    {
+      "id": "2023-02-01-calculator-launch",
+      "date": "2023-02-01",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "网页计算器上线",
+        "summary": "提供四则运算、小数输入、清空和逐位删除。计算结果与上一条表达式分行显示，并有其他小工具的入口。"
+      },
+      "en": {
+        "title": "Web calculator launched",
+        "summary": "Added arithmetic, decimal input, clear and delete controls, with the previous expression above the result and links to the other utilities."
+      },
+      "sourceCommits": [
+        "7b1d20d6d68e24fae2deac5a1b87537456448a5d",
+        "9c70f67fb0f9bbd03b5a174069759488a80db11a"
+      ]
     }
   ]
 }
